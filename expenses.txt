@@ -1,0 +1,8 @@
+11:01:2026 | Shivam Singh | Food | 399
+10:01:2026 | Shubham shing | lemon mojeto | 269
+10:01:2026 | Shubham singh | lemon mojeto | 269
+09:01:2026 | mamaji | mutton korma | 899
+12:01:2026 | MAHADEV | GANGAJAL | 1
+12:01:2026 | Rudra | bananashake | 149
+12:01:2026 | Rudra | bananashake | 149
+567 | gh | j | 99
